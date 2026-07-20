@@ -1,3 +1,4 @@
+import 'package:first_app/setting_screen.dart';
 import 'package:first_app/sign-in-screen.dart';
 import 'package:flutter/material.dart';
 
@@ -20,7 +21,7 @@ class _State extends State<SplashScreen> {
   splashDelay()async{
     await Future.delayed(Duration(seconds: 3));
 
-    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=> SigninScreen()));
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (context)=> SettingScreen()));
 
 
   }

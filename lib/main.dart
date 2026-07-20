@@ -1,6 +1,8 @@
 import 'package:first_app/splash_screen.dart';
 import 'package:flutter/material.dart';
 
+import 'count.dart';
+
 void main() {
   runApp(const MyApp());
 }
@@ -16,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: SplashScreen(),
+      home: CounterScreen(),
     );
   }
 }
