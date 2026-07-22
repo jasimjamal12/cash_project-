@@ -1,4 +1,5 @@
 import 'package:first_app/splash_screen.dart';
+import 'package:first_app/weather%20screen.dart';
 import 'package:flutter/material.dart';
 
 import 'count.dart';
@@ -18,7 +19,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: CounterScreen(),
+      home: WeatherScreen(),
     );
   }
 }
